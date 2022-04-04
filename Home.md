@@ -14,9 +14,13 @@ I downloaded the project code from our Github Repository, and installed all of t
 
 ## Week 3 (3/7/2022)
 
+This week, not much was done because I was on Spring Break and was traveling for most of it. However, I did do a lot of research whenever I could about obfuscators and their different features. I looked into currently existing repositories that deal with obfuscation. I saw many different algorithms or techniques on how the obfuscation was done.
+
 ## Week 4 (3/14/2022)
 
 ## Week 5 (3/21/2022)
+
+I updated the repository's README and added a contribution guideline. I have also started the process of inserting dummy code feature of the project. A lot of it this week was mainly looking into ways on how to do this and testing different things out.
 
 ## Week 6 (3/28/2022)
 
