@@ -10,3 +10,19 @@ This week, I chose to work on The Obfuscatinator project. This project takes in 
 ## Week 2 (2/28/2022)
 
 I downloaded the project code from our Github Repository, and installed all of the tools and packages needed for The Obfuscatinator. For example, I installed Maven and ensured that I could run and build the project.
+
+## Week 3 (3/7/2022)
+
+## Week 4 (3/14/2022)
+
+## Week 5 (3/21/2022)
+
+## Week 6 (3/28/2022)
+
+## Week 7 (4/4/2022)
+
+## Week 8 (4/11/2022)
+
+## Week 9 (4/18/2022)
+
+## Week 10 (4/25/2022)
