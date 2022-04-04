@@ -2,14 +2,15 @@
 
 A project area that I am interested in is a web application that brings people together that are in the same area or maybe go to the same school. Some existing open source projects that are similar in purpose are [Campus](https://observatory.rcos.io/projects/aryzle/campus-ios/profile), which looks to see who is on campus at the moment. There's also another open source project [drawing-game](https://observatory.rcos.io/projects/elihschiff/drawing-game/profile) that allows multiple people play together in a drawing competition in a web application. These projects help unite people, so there is a similar area of interest. My project differs in a better way because it'll allow people who are in similar locations to get together and hopefully expand on the activities that can be done between them, like messaging. I am not completely sure on the technologies that would be needed to create this project, but some potential technologies include using some type of API and maybe reactJS. The end goal of this project is to have some type of web application that will allow people on the same campus to come together and get to know each other. This is potentially useful for people who are incoming freshmen or people on campus who are trying to look for friends.
 
+# Project Blog For The Spring 2022 Semester (The Obfuscatorinator)
 
 ## Week 1 (2/21/2022)
 
-This week, I chose to work on The Obfuscatinator project. This project takes in a Java Project and obfuscates it the change up the source code. My team and I worked on the Project Proposal to detail the different features that we wanted to include and specify our goals/milestones for each week of the project.
+This week, I chose to work on The Obfuscatorinator project. This project takes in a Java Project and obfuscates it the change up the source code. My team and I worked on the Project Proposal to detail the different features that we wanted to include and specify our goals/milestones for each week of the project.
 
 ## Week 2 (2/28/2022)
 
-I downloaded the project code from our Github Repository, and installed all of the tools and packages needed for The Obfuscatinator. For example, I installed Maven and ensured that I could run and build the project.
+I downloaded the project code from our Github Repository, and installed all of the tools and packages needed for The . For example, I installed Maven and ensured that I could run and build the project.
 
 ## Week 3 (3/7/2022)
 
