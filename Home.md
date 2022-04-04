@@ -18,6 +18,8 @@ This week, not much was done because I was on Spring Break and was traveling for
 
 ## Week 4 (3/14/2022)
 
+This week, I was extremely busy with other classes and activities, so not much was contributed by me. I started to work on some non-code sections of the project.
+
 ## Week 5 (3/21/2022)
 
 I updated the repository's README to add a lot more detail than what was originally included so that developers who see our repository at first glance have a better understanding of what The Obfuscatorinator is. I also added a contribution guideline that includes how to deal with project-related things, like reporting bugs, creating pull requests, etc. I have also started the process of inserting the dummy code feature of the project. A lot of it this week was mainly looking into ways on how to do this and testing different things out.
