@@ -20,11 +20,11 @@ This week, not much was done because I was on Spring Break and was traveling for
 
 ## Week 5 (3/21/2022)
 
-I updated the repository's README to add a lot more detail than what was originally included so that developers who see our repositoryat first glance have a better understanding of what The Obfuscatorinator is. I also added a contribution guideline that includes how to deal with project-related things, like reporting bugs, creating pull requests, etc. I have also started the process of inserting dummy code feature of the project. A lot of it this week was mainly looking into ways on how to do this and testing different things out.
+I updated the repository's README to add a lot more detail than what was originally included so that developers who see our repository at first glance have a better understanding of what The Obfuscatorinator is. I also added a contribution guideline that includes how to deal with project-related things, like reporting bugs, creating pull requests, etc. I have also started the process of inserting the dummy code feature of the project. A lot of it this week was mainly looking into ways on how to do this and testing different things out.
 
 ## Week 6 (3/28/2022)
 
-
+For this week, I wrote more code for the inserting dummy code section. It has been taking me a while since I was unsure of how to accomplish this, especially in java.
 
 ## Week 7 (4/4/2022)
 
