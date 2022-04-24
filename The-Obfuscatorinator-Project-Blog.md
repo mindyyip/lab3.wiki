@@ -25,7 +25,7 @@ I updated the repository's README to add a lot more detail than what was origina
 For this week, I wrote more code for the inserting dummy code section. It has been taking me a while since I was unsure of how to accomplish this, especially in java. A lot of this week was just figuring out how to set things up in java and running the different files and tests for this project.
 
 ## Week 7 (4/4/2022)
-This week, I have written the
+This week, I have written the code for creating a dummy class. This dummy class would include a long length of print statements and setting a dummy variable to a random value. Then, I wrote code to actually insert this class into our testing file. I also wrote code to actually modify the file to test it out, but this will get removed later since it is only for developing and debugging purposes.
 
 ## Week 8 (4/11/2022)
 I worked on inserting random dummy strings. There were some issues that I ran into throughout this week because I realized that placing in dummy code could be tricky, especially since there is no guarantee on what a java file looks like and what style guidelines/format it is following.
